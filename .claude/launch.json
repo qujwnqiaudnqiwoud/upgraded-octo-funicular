@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "FinSight AI",
+      "runtimeExecutable": "C:\\Users\\36153\\Desktop\\学习\\大二下\\生成式ai\\finsight_ai\\.venv\\Scripts\\python.exe",
+      "runtimeArgs": ["-m", "streamlit", "run", "app.py", "--server.headless", "true"],
+      "port": 8501
+    }
+  ]
+}
